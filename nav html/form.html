@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Address Form with Edit</title>
+    <link rel="stylesheet" href="form.css" />
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Address Form</h2>
+        <form id="addressForm">
+            <!-- <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <div class="input-wrapper">
+          <input type="text" id="fullname" disabled value="John Doe" />
+          <button type="button" class="edit-btn" onclick="enableEdit('fullname')">✏️</button>
+        </div>
+      </div> -->
+
+            <div class="form-group">
+                <label for="street">Parmanent Address 1*</label>
+                <div class="input-wrapper">
+                    <input type="text" id="street"/>
+                    <!-- <button type="button" class="edit-btn" onclick="enableEdit('street')">✏️</button> -->
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="street">Parmanent Address 2</label>
+                <div class="input-wrapper">
+                    <input type="text" id="street"/>
+                    <!-- <button type="button" class="edit-btn" onclick="enableEdit('street')">✏️</button> -->
+                </div>
+            </div>
+
+
+            <div class="form-group">
+                <div class="setmid">
+                    <label for="city" style="position: relative; bottom: 20px;">City</label>
+                    <br>
+                    <div class="input-wrapper" style="position: absolute;">
+                        <input type="text" id="city" style="width: 140px;" />
+                        <!-- <button type="button" class="edit-btn" onclick="enableEdit('city')">✏️</button> -->
+                    </div>
+                    <label for="state" style="position: relative; bottom: 20px; left: -46px;">State</label>
+                    <br>
+                    <div class="input-wrapper" style="position: absolute; left: 205px;">
+                        <input type="text" id="state" style="width: 140px;" />
+                        <!-- <button type="button" class="edit-btn" onclick="enableEdit('state')">✏️</button> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="form-group">
+                <label for="state">State</label>
+                <div class="input-wrapper">
+                    <input type="text" id="state" disabled value="NY" />
+                    <button type="button" class="edit-btn" onclick="enableEdit('state')">✏️</button>
+                </div>
+            </div> -->
+
+            <div class="form-group">
+                <label for="zip">ZIP Code</label>
+                <div class="input-wrapper">
+                    <input type="text" id="zip"/>
+                    <!-- <button type="button" class="edit-btn">✏️</button> -->
+                </div>
+            </div>
+
+            <!-- <div class="form-group">
+                <label for="country">Country</label>
+                <div class="input-wrapper">
+                    <input type="text" id="country" disabled value="USA" />
+                    <button type="button" class="edit-btn" onclick="enableEdit('country')">✏️</button>
+                </div>
+            </div> -->
+            <div class="btnset">
+                <button type="submit" class="submit-btn">Edit</button>
+                <button type="submit" class="submit-btn">Save Address</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- <script>
+        function enableEdit(id) {
+            const input = document.getElementById(id);
+            input.disabled = false;
+            input.focus();
+        }
+    </script> -->
+</body>
+
+</html>
